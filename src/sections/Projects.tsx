@@ -39,24 +39,7 @@ const projects: Project[] = [
     githubUrl: 'https://github.com',
     featured: true,
   },
-  {
-    title: 'Sokari - Diabetes Management App',
-    description: 'Application mobile Android pour le suivi quotidien de la glycémie, avec statistiques détaillées et fonctions de suivi pour une meilleure gestion du diabète.',
-    image: 'gradient-4',
-    tags: ['Android Studio', 'Java', 'SQLite', 'Material Design'],
-    liveUrl: '#',
-    githubUrl: 'https://github.com',
-    featured: true,
-  },
-  {
-    title: 'Hospitality Management System',
-    description: 'Application multiplateforme pour la gestion de restaurants et hôtels, avec système de réservation, gestion des commandes et tableau de bord administrateur.',
-    image: 'gradient-2',
-    tags: ['Ionic', 'Angular', '.NET Core', 'TypeScript', 'SQL Server'],
-    liveUrl: '#',
-    githubUrl: 'https://github.com',
-    featured: true,
-  },
+
   {
     title: 'Workflow Automation Suite',
     description: 'Suite d\'automatisation n8n pour synchronisation de données entre Google Sheets, Gmail, Telegram et WhatsApp avec notifications automatiques.',
@@ -84,15 +67,7 @@ const projects: Project[] = [
     githubUrl: 'https://github.com',
     featured: false,
   },
-  {
-    title: 'Task Management Dashboard',
-    description: 'Tableau de bord de gestion de tâches avec React, permettant le suivi des projets, assignation des tâches et rapports automatisés.',
-    image: 'gradient-6',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB'],
-    liveUrl: '#',
-    githubUrl: 'https://github.com',
-    featured: false,
-  },
+
 ];
 
 const gradients: Record<string, string> = {
