@@ -16,15 +16,11 @@ const skills: Skill[] = [
   
   // WordPress & Web
   { name: 'WordPress', level: 95, category: 'Web' },
-  { name: 'HTML5 / CSS3', level: 90, category: 'Web' },
-  { name: 'JavaScript', level: 85, category: 'Web' },
-  { name: 'PHP', level: 80, category: 'Web' },
   { name: 'SEO Optimisation', level: 75, category: 'Web' },
   
   // Frameworks Frontend
   { name: 'Angular', level: 80, category: 'Frontend' },
   { name: 'Ionic', level: 78, category: 'Frontend' },
-  { name: 'TypeScript', level: 85, category: 'Frontend' },
   
   // Backend & Mobile
   { name: 'Node.js', level: 80, category: 'Backend' },
