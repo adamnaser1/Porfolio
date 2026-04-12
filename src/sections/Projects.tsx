@@ -18,7 +18,7 @@ const projects: Project[] = [
     image: 'gradient-1',
     tags: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vite'],
     liveUrl: 'https://sokkar-care.vercel.app',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/adamnaser1/Sokkar-Care',
     featured: true,
   },
   {
@@ -27,7 +27,7 @@ const projects: Project[] = [
     image: 'gradient-2',
     tags: ['React TSX', 'Vite', 'Supabase', 'Vision AI', 'Tailwind CSS'],
     liveUrl: 'https://calocal-self.vercel.app',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/adamnaser1/CaloCal',
     featured: true,
   },
   {
