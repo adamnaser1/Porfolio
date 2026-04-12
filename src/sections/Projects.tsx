@@ -13,9 +13,36 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: 'SokkarCare - Diabetes Management Platform',
+    description: 'Plateforme web moderne pour la gestion personnalisée de la santé diabétique. Suivi en temps réel de la glycémie, analytics avancées, et conseils adaptés à votre profil. Interface intuitive et recommandations basées sur les données.',
+    image: 'gradient-1',
+    tags: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vite'],
+    liveUrl: 'https://sokkar-care.vercel.app',
+    githubUrl: 'https://github.com',
+    featured: true,
+  },
+  {
+    title: 'CaloCal - Smart Nutrition Tracker',
+    description: 'Application IA pour le suivi intelligent des calories et macronutriments. Vision par IA pour la reconnaissance automatique des repas de la cuisine tunisienne et nord-africaine. Suivi nutritionnel avancé avec recommandations personnalisées.',
+    image: 'gradient-2',
+    tags: ['React TSX', 'Vite', 'Supabase', 'Vision AI', 'Tailwind CSS'],
+    liveUrl: 'https://calocal-self.vercel.app',
+    githubUrl: 'https://github.com',
+    featured: true,
+  },
+  {
+    title: 'Developer Portfolio - WordPress',
+    description: 'Portfolio professionnel vitrine créé avec WordPress. Showcasing pour un développeur avec design moderne, sections de services, projets, et formulaire de contact automatisé. Example de maîtrise de WordPress et design web.',
+    image: 'gradient-3',
+    tags: ['WordPress', 'PHP', 'JavaScript', 'WooCommerce', 'SEO'],
+    liveUrl: 'https://dev-adam-portfolio.pantheonsite.io',
+    githubUrl: 'https://github.com',
+    featured: true,
+  },
+  {
     title: 'Sokari - Diabetes Management App',
     description: 'Application mobile Android pour le suivi quotidien de la glycémie, avec statistiques détaillées et fonctions de suivi pour une meilleure gestion du diabète.',
-    image: 'gradient-1',
+    image: 'gradient-4',
     tags: ['Android Studio', 'Java', 'SQLite', 'Material Design'],
     liveUrl: '#',
     githubUrl: 'https://github.com',
@@ -69,12 +96,12 @@ const projects: Project[] = [
 ];
 
 const gradients: Record<string, string> = {
-  'gradient-1': 'from-cyan-500 to-blue-600',
-  'gradient-2': 'from-emerald-500 to-teal-600',
-  'gradient-3': 'from-violet-500 to-purple-600',
-  'gradient-4': 'from-amber-500 to-orange-600',
-  'gradient-5': 'from-rose-500 to-pink-600',
-  'gradient-6': 'from-indigo-500 to-blue-600',
+  'gradient-1': 'from-red-500 to-pink-600',      // SokkarCare - Health/Medical
+  'gradient-2': 'from-green-500 to-emerald-600',  // CaloCal - Nutrition/Health
+  'gradient-3': 'from-purple-500 to-violet-600',  // WordPress Portfolio
+  'gradient-4': 'from-cyan-500 to-blue-600',      // Sokari Android
+  'gradient-5': 'from-rose-500 to-pink-600',      // Legacy
+  'gradient-6': 'from-indigo-500 to-blue-600',    // Legacy
 };
 
 export default function Projects() {

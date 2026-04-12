@@ -7,6 +7,13 @@ interface Skill {
 }
 
 const skills: Skill[] = [
+  // Web & React
+  { name: 'React', level: 90, category: 'Frontend' },
+  { name: 'React TypeScript (TSX)', level: 88, category: 'Frontend' },
+  { name: 'Vite', level: 85, category: 'Frontend' },
+  { name: 'Tailwind CSS', level: 92, category: 'Frontend' },
+  { name: 'Supabase', level: 85, category: 'Backend' },
+  
   // WordPress & Web
   { name: 'WordPress', level: 95, category: 'Web' },
   { name: 'HTML5 / CSS3', level: 90, category: 'Web' },
@@ -15,10 +22,9 @@ const skills: Skill[] = [
   { name: 'SEO Optimisation', level: 75, category: 'Web' },
   
   // Frameworks Frontend
-  { name: 'React', level: 85, category: 'Frontend' },
   { name: 'Angular', level: 80, category: 'Frontend' },
   { name: 'Ionic', level: 78, category: 'Frontend' },
-  { name: 'TypeScript', level: 75, category: 'Frontend' },
+  { name: 'TypeScript', level: 85, category: 'Frontend' },
   
   // Backend & Mobile
   { name: 'Node.js', level: 80, category: 'Backend' },
