@@ -2,8 +2,13 @@ name: Build and deploy to GitHub Pages
 
 on:
   push:
-    branches: [ master, main ]
+    branches: [ master, main, gh-pages ]
   workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
   build-deploy:
