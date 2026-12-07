@@ -1,62 +1,33 @@
 import { useState } from 'react';
-import { Mail, MapPin, Phone, Send, Linkedin, Github, Twitter, CheckCircle } from 'lucide-react';
+import { Mail, MapPin, Phone, Send, Linkedin, Github, CheckCircle } from 'lucide-react';
 
 const contactInfo = [
-  {
-    icon: Mail,
-    label: 'Email',
-    value: 'ademnasr2002@gmail.com',
-    href: 'mailto:ademnasr2002@gmail.com',
-  },
-  {
-    icon: Phone,
-    label: 'Téléphone',
-    value: '+216 29 319 172',
-    href: 'tel:+21629319172',
-  },
-  {
-    icon: MapPin,
-    label: 'Localisation',
-    value: 'Sfax, Tunisia',
-    href: '#',
-  },
+  { icon: Mail, label: 'Email', value: 'ademnasr2002@gmail.com', href: 'mailto:ademnasr2002@gmail.com' },
+  { icon: Phone, label: 'Téléphone', value: '+216 29 319 172', href: 'tel:+21629319172' },
+  { icon: MapPin, label: 'Localisation', value: 'Tunis, Tunisia', href: '#contact' },
 ];
 
 const socialLinks = [
-  { icon: Github, href: 'https://github.com', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-  { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
+  { icon: Github, href: 'https://github.com/adamnaser1', label: 'GitHub' },
+  { icon: Linkedin, href: 'https://linkedin.com/in/adam-naser-825519296', label: 'LinkedIn' },
 ];
 
 export default function Contact() {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    subject: '',
-    message: '',
-  });
+  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData((prev) => ({
-      ...prev,
-      [e.target.name]: e.target.value,
-    }));
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    // Simulate form submission
     await new Promise((resolve) => setTimeout(resolve, 1500));
-    
     setIsSubmitting(false);
     setIsSubmitted(true);
     setFormData({ name: '', email: '', subject: '', message: '' });
-    
-    // Reset success message after 5 seconds
     setTimeout(() => setIsSubmitted(false), 5000);
   };
 
@@ -77,7 +48,7 @@ export default function Contact() {
             Travaillons Ensemble
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Vous avez un projet en tête ? N'hésitez pas à me contacter. Discutons de la façon dont je peux vous aider.
+            Vous avez un projet web, mobile, SaaS ou d’automatisation ? Discutons de la meilleure solution pour vos besoins.
           </p>
         </div>
 
@@ -132,14 +103,13 @@ export default function Contact() {
                   <span className="text-sm font-medium text-foreground">Disponible pour des projets</span>
                 </div>
                 <p className="text-sm text-muted-foreground">
-                  Je suis actuellement disponible pour de nouveaux projets freelance et opportunités professionnelles. 
-                  Temps de réponse : sous 24 heures.
+                  Freelance ou opportunité professionnelle en environnement international. Temps de réponse : sous 24 heures.
                 </p>
               </div>
 
               {/* CV Download */}
               <a
-                href="/CV_Adam_Naser.pdf"
+                href="/CV_Adam_Naser_EN_ATS.pdf"
                 download
                 className="flex items-center gap-4 p-4 glass rounded-xl hover:bg-white/10 transition-all group border border-cyan-500/30"
               >
@@ -150,7 +120,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Télécharger mon CV</p>
-                  <p className="text-foreground font-medium">CV_Adam_Naser.pdf</p>
+                  <p className="text-foreground font-medium">CV_Adam_Naser_EN_ATS.pdf</p>
                 </div>
               </a>
             </div>
@@ -165,10 +135,10 @@ export default function Contact() {
                     <CheckCircle className="w-8 h-8 text-green-500" />
                   </div>
                   <h3 className="text-xl font-semibold text-foreground mb-2">
-                    Message Envoyé!
+                    Message Envoyé !
                   </h3>
                   <p className="text-muted-foreground">
-                    Merci de m'avoir contacté. Je vous répondrai dans les plus brefs délais.
+                    Merci de m’avoir contacté. Je vous répondrai dans les plus brefs délais.
                   </p>
                 </div>
               ) : (
@@ -218,13 +188,13 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       className="w-full px-4 py-3 bg-muted border border-border rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500 transition-all"
-                      placeholder="Demande de projet"
+                      placeholder="Sujet de votre message"
                     />
                   </div>
 
                   <div>
                     <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
-                      Message
+                      Votre Message
                     </label>
                     <textarea
                       id="message"
@@ -234,14 +204,14 @@ export default function Contact() {
                       required
                       rows={5}
                       className="w-full px-4 py-3 bg-muted border border-border rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500 transition-all resize-none"
-                      placeholder="Parlez-moi de votre projet..."
+                      placeholder="Décrivez votre projet ou votre besoin..."
                     />
                   </div>
 
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full flex items-center justify-center gap-2 px-8 py-4 text-base font-semibold text-white bg-primary rounded-xl hover:bg-primary/90 transition-all hover:scale-[1.02] disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:scale-100"
+                    className="w-full flex items-center justify-center gap-2 px-8 py-4 text-base font-semibold text-white bg-primary rounded-xl hover:bg-primary/90 transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
                   >
                     {isSubmitting ? (
                       <>

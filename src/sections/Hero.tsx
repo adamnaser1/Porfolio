@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { ArrowDown, Github, Linkedin, Twitter, Mail } from 'lucide-react';
+import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react';
 
 export default function Hero() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -124,13 +124,13 @@ export default function Hero() {
         </h1>
 
         {/* Subtitle */}
-        <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-8 animate-slide-up stagger-2">
-          Développeur WordPress & Automation n8n
+        <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-8 animate-slide-up stagger-2">
+          Full-Stack Developer & n8n Automation Specialist
         </p>
 
         {/* Description */}
-        <p className="text-base text-muted-foreground/80 max-w-xl mx-auto mb-10 animate-slide-up stagger-3">
-          Développeur orienté solutions digitales spécialisé en création de sites WordPress performants et en automatisation des processus via n8n.
+        <p className="text-base text-muted-foreground/80 max-w-2xl mx-auto mb-10 animate-slide-up stagger-3">
+          Je conçois des applications web et mobiles, des plateformes e-commerce multi-boutiques et des automatisations n8n fiables — du produit au déploiement.
         </p>
 
         {/* CTA Buttons */}
@@ -160,9 +160,8 @@ export default function Hero() {
         {/* Social Links */}
         <div className="flex items-center justify-center gap-4 animate-slide-up stagger-5">
           {[
-            { icon: Github, href: 'https://github.com', label: 'GitHub' },
-            { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-            { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
+            { icon: Github, href: 'https://github.com/adamnaser1', label: 'GitHub' },
+            { icon: Linkedin, href: 'https://linkedin.com/in/adam-naser-825519296', label: 'LinkedIn' },
             { icon: Mail, href: 'mailto:ademnasr2002@gmail.com', label: 'Email' },
           ].map((social) => (
             <a

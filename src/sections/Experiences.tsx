@@ -13,106 +13,75 @@ interface Experience {
 const experiences: Experience[] = [
   {
     type: 'work',
-    title: 'Développeur Frontend React & Supabase',
-    organization: 'Projets personnels & Freelance',
-    location: 'Remote, Tunisia',
-    period: '2025 - Présent',
-    description: [
-      'Développement d’applications web modernes (SokkarCare, CaloCal, Portfolio) avec React, TypeScript, Vite et Tailwind CSS.',
-      'Mise en place de bases de données cloud avec Supabase et intégration d’authentification sécurisée.',
-      'Déploiement continu sur Vercel et GitHub Pages.',
-      'Optimisation UI/UX pour une expérience utilisateur fluide et responsive.',
-      'Collaboration avec des clients internationaux et gestion de projets de A à Z.',
-    ],
-    skills: ['React', 'TypeScript', 'Vite', 'Supabase', 'Tailwind CSS', 'Vercel', 'UI/UX'],
-  },
-  {
-    type: 'work',
-    title: 'Créateur d’applications IA & Vision',
-    organization: 'Projet CaloCal',
-    location: 'Remote, Tunisia',
-    period: '2025 - Présent',
-    description: [
-      'Conception d’une application de suivi nutritionnel avec reconnaissance automatique des repas par IA.',
-      'Développement de modules de vision par ordinateur pour la détection de plats locaux.',
-      'Intégration d’algorithmes de recommandations personnalisées pour la santé.',
-      'Déploiement sur Vercel et gestion de la base de données avec Supabase.',
-    ],
-    skills: ['Vision AI', 'React', 'Supabase', 'Vite', 'Tailwind CSS'],
-  },
-  {
-    type: 'work',
     title: 'Spécialiste Automatisation & Workflows (n8n)',
     organization: 'Freelance',
-    location: 'Safaqis, Tunisia',
-    period: '2024 - Présent',
+    location: 'Sfax, Tunisie',
+    period: 'Janvier 2025 – Janvier 2026',
     description: [
-      'Automatisation de processus métiers avec n8n (Google Sheets, Gmail, Telegram, WhatsApp).',
-      'Intégration d’APIs REST, Webhooks et notifications automatiques.',
-      'Documentation technique et accompagnement utilisateurs.',
+      'Conception de workflows métier avec n8n et intégration de services tiers via APIs REST et webhooks.',
+      'Synchronisation des données avec Google Sheets, Gmail, Telegram et WhatsApp.',
+      'Gestion des erreurs, tests, optimisation et documentation technique des automatisations.',
     ],
-    skills: ['n8n', 'APIs REST', 'Webhooks', 'Google Workspace', 'Automation'],
+    skills: ['n8n', 'APIs REST', 'Webhooks', 'Google Workspace'],
   },
   {
     type: 'work',
-    title: 'Développeur Android – Application Santé',
-    organization: 'Projet SokkarCare',
-    location: 'Sfax, Tunisia',
-    period: '2024 - 2025',
-    description: [
-      'Développement de l’application mobile SokkarCare pour le suivi du diabète.',
-      'Gestion des mesures, statistiques et interface utilisateur intuitive.',
-      'Optimisation des performances et sécurité des données.',
-    ],
-    skills: ['Android Studio', 'Java/Kotlin', 'SQLite', 'UI/UX'],
-  },
-  {
-    type: 'work',
-    title: 'Développeur Web WordPress & SEO',
+    title: 'Développeur Web & Solutions Digitales',
     organization: 'Freelance',
-    location: 'Safaqis, Tunisia',
-    period: '2023 - Présent',
+    location: 'Sfax, Tunisie',
+    period: 'Novembre 2024 – Décembre 2025',
     description: [
-      'Création de sites vitrines et e-commerce avec WordPress et WooCommerce.',
-      'Personnalisation de thèmes, optimisation SEO et intégration de formulaires.',
-      'Maintenance, sécurité et support client.',
+      'Création de sites vitrines et dynamiques WordPress avec thèmes personnalisés et SEO de base.',
+      'Intégration de formulaires de contact et d’automatisations simples par email.',
+      'Maintenance, mises à jour et sécurisation des sites web.',
     ],
-    skills: ['WordPress', 'WooCommerce', 'PHP', 'SEO', 'HTML/CSS'],
+    skills: ['WordPress', 'PHP', 'SEO', 'HTML/CSS'],
   },
   {
     type: 'work',
-    title: 'Stagiaire Développement Fullstack',
+    title: 'Stagiaire Développeur Logiciel – Multicross',
     organization: 'All Tech Company',
-    location: 'Djerba, Tunisia',
-    period: 'Janvier 2024 - Juin 2024',
+    location: 'Djerba, Tunisie',
+    period: 'Janvier 2024 – Juin 2024',
     description: [
-      'Développement d’une application de gestion pour la restauration et l’hôtellerie.',
-      'Front-end avec Ionic/Angular, back-end avec .NET Core.',
-      'Collaboration agile et intégration des retours utilisateurs.',
+      'Développement d’une application cross-platform pour la restauration et l’hôtellerie.',
+      'Front-end Ionic/Angular et back-end .NET Core.',
+      'Recueil des besoins, tests et intégration des retours utilisateurs.',
     ],
-    skills: ['Ionic', 'Angular', '.NET Core', 'TypeScript'],
+    skills: ['Ionic', 'Angular', '.NET Core', 'Agile'],
+  },
+  {
+    type: 'work',
+    title: 'Scrum Master',
+    organization: 'Zrayeb Company',
+    location: 'Djerba, Tunisie',
+    period: 'Février 2023 – Mai 2023',
+    description: [
+      'Pilotage de la création d’un site web pour l’organisation d’événements.',
+      'Gestion du backlog produit et animation des cérémonies Scrum.',
+      'Collaboration avec les développeurs pour améliorer l’expérience utilisateur.',
+    ],
+    skills: ['Scrum', 'Backlog', 'UX', 'Communication'],
   },
   {
     type: 'education',
-    title: 'Licence en Technologies de l’Information',
+    title: 'Bachelor appliqué en Technologies de l’Information',
     organization: 'Institut Supérieur des Études Technologiques',
-    location: 'Djerba, Tunisia',
-    period: '2021 - 2024',
+    location: 'Djerba, Tunisie',
+    period: 'Septembre 2021 – Juillet 2024',
     description: [
-      'Spécialisation : Multimédia et Développement Web.',
-      'Formation complète en développement web et mobile.',
-      'Projets pratiques en équipe et individuels.',
+      'Spécialité : Multimédia et Développement Web.',
+      'Formation en développement web, applications mobiles, bases de données et travaux pratiques.',
     ],
   },
   {
     type: 'education',
-    title: 'Baccalauréat Sciences Techniques',
+    title: 'Baccalauréat – Sciences Techniques',
     organization: 'Lycée Alaahd Aljadid',
-    location: 'Sfax, Tunisia',
-    period: '2017 - 2021',
+    location: 'Sfax, Tunisie',
+    period: 'Septembre 2017 – Juillet 2021',
     description: [
-      'Obtention du baccalauréat avec mention.',
-      'Spécialisation en sciences techniques.',
+      'Formation générale orientée sciences techniques.',
     ],
   },
 ];
@@ -152,7 +121,7 @@ export default function Experiences() {
             Mon Parcours Professionnel
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Une timeline de mon évolution professionnelle, de mes débuts à mes projets actuels.
+            Une évolution du développement logiciel vers les solutions SaaS, e-commerce, ERP et l’automatisation.
           </p>
         </div>
 
@@ -246,20 +215,6 @@ export default function Experiences() {
               );
             })}
           </div>
-        </div>
-
-        {/* Download Resume CTA */}
-        <div className="mt-16 text-center reveal">
-          <a
-            href="/CV_Adam_Naser.pdf"
-            download
-            className="inline-flex items-center gap-2 px-8 py-4 text-base font-semibold text-white bg-primary rounded-full hover:bg-primary/90 transition-all hover:scale-105 glow"
-          >
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-            </svg>
-            Télécharger mon CV
-          </a>
         </div>
       </div>
     </section>
