@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#172638"/><stop offset="1" stop-color="#23384A"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F2F7FC"/><stop offset="1" stop-color="#E6F0F6"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39C7A4"/><stop offset="1" stop-color="#58A9D7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+  <circle cx="180" cy="125" r="190" fill="#43D3B7" opacity=".055"/><circle cx="1020" cy="610" r="250" fill="#688AFF" opacity=".07"/>
+  <text x="86" y="137" fill="#E8F1F7" font-family="Arial,sans-serif" font-size="33" font-weight="700">Sokari</text>
+  <text x="86" y="169" fill="#A9BDC8" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">DAILY GLUCOSE COMPANION</text>
+  <rect x="86" y="207" width="286" height="2" fill="#547082" opacity=".7"/>
+  <text x="86" y="260" fill="#DCE8ED" font-family="Arial,sans-serif" font-size="15">Your daily readings,</text><text x="86" y="285" fill="#DCE8ED" font-family="Arial,sans-serif" font-size="15">all in one simple place.</text>
+  <g>
+    <rect x="86" y="337" width="260" height="83" rx="15" fill="#223A4A" stroke="#436073"/>
+    <circle cx="121" cy="378" r="19" fill="#314F5B"/><path d="M121 367c-7 8-9 12-9 16 0 6 4 10 9 10s9-4 9-10c0-4-2-8-9-16z" fill="#53D0B2"/>
+    <text x="154" y="373" fill="#91A9B7" font-family="Arial,sans-serif" font-size="10">TODAY’S AVERAGE</text><text x="154" y="399" fill="#F2F7F6" font-family="Arial,sans-serif" font-size="20" font-weight="700">112 mg/dL</text>
+  </g>
+  <g>
+    <rect x="86" y="438" width="260" height="83" rx="15" fill="#223A4A" stroke="#436073"/>
+    <circle cx="121" cy="479" r="19" fill="#314F5B"/><path d="M112 479h18m-9-9v18" stroke="#68BEE0" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="154" y="474" fill="#91A9B7" font-family="Arial,sans-serif" font-size="10">READINGS THIS WEEK</text><text x="154" y="500" fill="#F2F7F6" font-family="Arial,sans-serif" font-size="20" font-weight="700">21 logged</text>
+  </g>
+  <rect x="86" y="562" width="158" height="43" rx="21" fill="#3AC5A5"/><text x="115" y="588" fill="#0F2B32" font-family="Arial,sans-serif" font-size="12" font-weight="700">Simple. Steady. You.</text>
+  <ellipse cx="794" cy="654" rx="210" ry="23" fill="#09131E" opacity=".4"/>
+  <rect x="644" y="45" width="304" height="616" rx="48" fill="#101A24" stroke="#526778" stroke-width="3"/>
+  <rect x="656" y="58" width="280" height="590" rx="38" fill="url(#screen)"/>
+  <rect x="742" y="68" width="108" height="19" rx="9" fill="#101A24"/>
+  <g fill="#273A4B" font-family="Arial,sans-serif"><text x="681" y="111" font-size="10" font-weight="700">9:41</text><path d="M889 101h3v7h-3zm6-3h3v10h-3zm6-3h3v13h-3z" fill="#33485A"/><rect x="908" y="98" width="15" height="10" rx="2" stroke="#33485A" stroke-width="1.5"/><path d="M924 101v4" stroke="#33485A" stroke-width="2"/></g>
+  <circle cx="681" cy="145" r="15" fill="#E3ECF2"/><path d="m684 140-5 5 5 5" stroke="#52697B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="718" y="150" fill="#293A49" font-family="Arial,sans-serif" font-size="16" font-weight="700">Today</text>
+  <circle cx="909" cy="145" r="15" fill="#DDECE9"/><circle cx="909" cy="145" r="5" fill="#57B89C"/>
+  <text x="680" y="195" fill="#718392" font-family="Arial,sans-serif" font-size="11">Good morning, Adam</text>
+  <rect x="676" y="211" width="240" height="172" rx="19" fill="#FFFFFF" stroke="#E3EAF0"/>
+  <text x="697" y="241" fill="#788896" font-family="Arial,sans-serif" font-size="10" font-weight="700">CURRENT GLUCOSE</text>
+  <text x="697" y="300" fill="#293A49" font-family="Arial,sans-serif" font-size="46" font-weight="700">108</text><text x="799" y="298" fill="#91A0AC" font-family="Arial,sans-serif" font-size="13">mg/dL</text>
+  <rect x="697" y="315" width="112" height="23" rx="11" fill="#E4F6EE"/><circle cx="711" cy="326" r="4" fill="#58B98B"/><text x="722" y="330" fill="#4B9F79" font-family="Arial,sans-serif" font-size="9" font-weight="700">Within range</text>
+  <path d="M697 364h194" stroke="#E9EEF2"/><text x="697" y="377" fill="#8B99A6" font-family="Arial,sans-serif" font-size="9">Last checked 10:24 AM</text>
+  <rect x="676" y="398" width="240" height="145" rx="19" fill="#FFFFFF" stroke="#E3EAF0"/>
+  <text x="697" y="427" fill="#344656" font-family="Arial,sans-serif" font-size="12" font-weight="700">This week</text><text x="697" y="446" fill="#93A0AB" font-family="Arial,sans-serif" font-size="9">Glucose history</text>
+  <g stroke="#EDF1F4"><path d="M698 469h196M698 495h196M698 521h196"/></g>
+  <path d="M700 508c16-16 25-8 40-12s24-23 39-17 24 12 38 1 23-6 38 5 23-9 38-15" stroke="#43B99C" stroke-width="2.8" stroke-linecap="round"/>
+  <g fill="#8E9BA6" font-family="Arial,sans-serif" font-size="8"><text x="698" y="536">MON</text><text x="745" y="536">TUE</text><text x="794" y="536">WED</text><text x="842" y="536">THU</text><text x="887" y="536">FRI</text></g>
+  <rect x="676" y="557" width="240" height="45" rx="14" fill="url(#green)"/><circle cx="704" cy="579" r="10" fill="#E9FFF8" opacity=".3"/><path d="M704 573v12m-6-6h12" stroke="#FFF" stroke-width="1.7" stroke-linecap="round"/><text x="725" y="583" fill="#FFF" font-family="Arial,sans-serif" font-size="12" font-weight="700">Log a reading</text>
+  <g><circle cx="710" cy="622" r="9" fill="#BAC9D2"/><circle cx="780" cy="622" r="9" fill="#54BDA1"/><circle cx="850" cy="622" r="9" fill="#BAC9D2"/><circle cx="910" cy="622" r="9" fill="#BAC9D2"/></g>
+  <text x="683" y="642" fill="#83919C" font-family="Arial,sans-serif" font-size="7">HOME</text><text x="757" y="642" fill="#4F9F8D" font-family="Arial,sans-serif" font-size="7">LOGS</text><text x="830" y="642" fill="#83919C" font-family="Arial,sans-serif" font-size="7">TRENDS</text><text x="892" y="642" fill="#83919C" font-family="Arial,sans-serif" font-size="7">PROFILE</text>
+  <rect x="959" y="170" width="170" height="66" rx="14" fill="#2A4553" stroke="#4E6A77"/><circle cx="981" cy="203" r="9" fill="#4DCAA9"/><text x="1000" y="199" fill="#D7E8E8" font-family="Arial,sans-serif" font-size="10" font-weight="700">Weekly insights</text><text x="1000" y="216" fill="#9FB6BD" font-family="Arial,sans-serif" font-size="9">Your trend looks steady ↗</text>
+</svg>

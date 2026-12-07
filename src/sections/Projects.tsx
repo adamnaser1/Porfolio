@@ -15,7 +15,7 @@ const projects: Project[] = [
   {
     title: 'Multi-Store E-Commerce & Retail ERP',
     description: 'Plateforme SaaS multi-boutiques avec ERP/POS, PostgreSQL RLS, MFA/RBAC, paiements tunisiens, inventaire, facturation A4, fidélité et interface FR/EN/AR.',
-    image: 'gradient-1',
+    image: 'projects/erp-retail.svg',
     tags: ['Next.js 15', 'React 19', 'Supabase', 'PostgreSQL', 'Three.js'],
     liveUrl: '#',
     githubUrl: 'https://github.com/adamnaser1',
@@ -24,7 +24,7 @@ const projects: Project[] = [
   {
     title: 'Qahwati – POS & Stock SaaS',
     description: 'Application bilingue de vente, stock et gestion du crédit pour cafés, avec réconciliation quotidienne, rapports de profit, exports CSV et sauvegarde JSON.',
-    image: 'gradient-2',
+    image: 'projects/qahwati-pos.svg',
     tags: ['React', 'Tailwind CSS', 'Recharts', 'Supabase'],
     liveUrl: '#',
     githubUrl: 'https://github.com/adamnaser1',
@@ -33,7 +33,7 @@ const projects: Project[] = [
   {
     title: 'CaloCal – AI Calorie Tracker',
     description: 'Application full-stack avec reconnaissance IA des aliments et analyse nutritionnelle, front-end React/TypeScript et back-end Python.',
-    image: 'gradient-3',
+    image: 'projects/calocal.svg',
     tags: ['React', 'TypeScript', 'Python', 'AI', 'Vercel'],
     liveUrl: 'https://calocal-self.vercel.app',
     githubUrl: 'https://github.com/adamnaser1/CaloCal',
@@ -42,7 +42,7 @@ const projects: Project[] = [
   {
     title: 'Sokkar Care 2 – Diabetes PWA',
     description: 'PWA bilingue pour le suivi des patients et de la glycémie, avec simulateur d’insuline, recettes adaptées et notifications push.',
-    image: 'gradient-4',
+    image: 'projects/sokkar-care.svg',
     tags: ['React 18', 'TypeScript', 'Zustand', 'Supabase'],
     liveUrl: 'https://sokkar-care.vercel.app',
     githubUrl: 'https://github.com/adamnaser1/Sokkar-Care',
@@ -51,7 +51,7 @@ const projects: Project[] = [
   {
     title: 'Sokari – Android Glucose Tracker',
     description: 'Application Android native permettant d’enregistrer la glycémie quotidienne et de consulter des statistiques détaillées.',
-    image: 'gradient-5',
+    image: 'projects/sokari-android.svg',
     tags: ['Android Studio', 'Kotlin', 'Java'],
     liveUrl: '#',
     githubUrl: 'https://github.com/adamnaser1',
@@ -60,22 +60,13 @@ const projects: Project[] = [
   {
     title: 'Lien Game – Interactive Web Game',
     description: 'Jeu interactif développé pour le navigateur avec des technologies web modernes.',
-    image: 'gradient-6',
+    image: 'projects/lien-game.svg',
     tags: ['JavaScript', 'HTML5', 'CSS3'],
     liveUrl: '#',
     githubUrl: 'https://github.com/adamnaser1/Lien-Game',
     featured: false,
   },
 ];
-
-const gradients: Record<string, string> = {
-  'gradient-1': 'from-cyan-500 to-blue-600',
-  'gradient-2': 'from-amber-500 to-orange-600',
-  'gradient-3': 'from-green-500 to-emerald-600',
-  'gradient-4': 'from-red-500 to-pink-600',
-  'gradient-5': 'from-violet-500 to-purple-600',
-  'gradient-6': 'from-indigo-500 to-blue-600',
-};
 
 export default function Projects() {
   const [filter, setFilter] = useState<'all' | 'featured'>('all');
@@ -102,9 +93,9 @@ export default function Projects() {
           {filteredProjects.map((project, index) => (
             <div key={project.title} className="reveal-scale group" style={{ transitionDelay: `${(index % 6) * 100}ms` }}>
               <div className="h-full glass rounded-2xl overflow-hidden hover:bg-white/10 transition-all hover:-translate-y-2 hover:glow">
-                <div className={`relative h-48 bg-gradient-to-br ${gradients[project.image]} overflow-hidden`}>
-                  <div className="absolute inset-0 bg-black/20" />
-                  <div className="absolute inset-0 flex items-center justify-center"><div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center"><span className="text-2xl font-bold text-white">{project.title.charAt(0)}</span></div></div>
+                <div className="relative h-48 overflow-hidden bg-muted">
+                  <img src={`${import.meta.env.BASE_URL}${project.image}`} alt={`${project.title} project mockup`} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <div className="absolute inset-0 bg-black/10" />
                   <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
                     {project.liveUrl !== '#' && <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl bg-white/20 backdrop-blur-sm text-white hover:bg-white/30 transition-colors" aria-label="Voir le projet"><ExternalLink size={20} /></a>}
                     <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl bg-white/20 backdrop-blur-sm text-white hover:bg-white/30 transition-colors" aria-label="Voir le code"><Github size={20} /></a>

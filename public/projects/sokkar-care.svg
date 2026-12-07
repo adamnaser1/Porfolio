@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#F2F5FF"/><stop offset="1" stop-color="#F9F1F5"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#718BFF"/><stop offset="1" stop-color="#8A6CE8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="672" rx="20" fill="#FBFCFF" stroke="#E4E7F1"/>
+  <rect x="24" y="24" width="218" height="672" rx="20" fill="#F7F8FC"/>
+  <path d="M222 24h20v672h-20z" fill="#F7F8FC"/>
+  <rect x="51" y="51" width="42" height="42" rx="14" fill="url(#blue)"/>
+  <path d="M72 59c-8 7-11 13-11 19 0 7 5 12 11 12s11-5 11-12c0-6-3-12-11-19z" fill="#FFF"/><path d="M65 78c1 4 4 6 8 6" stroke="#8A7CEA" stroke-width="2" stroke-linecap="round"/>
+  <text x="105" y="69" fill="#343C52" font-family="Arial,sans-serif" font-size="17" font-weight="700">Sokkar</text><text x="105" y="87" fill="#8E96A8" font-family="Arial,sans-serif" font-size="10">CARE</text>
+  <text x="51" y="137" fill="#A0A7B7" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">YOUR HEALTH</text>
+  <rect x="39" y="155" width="186" height="43" rx="11" fill="#EAEAFF"/><rect x="54" y="170" width="14" height="14" rx="4" fill="#777CE9"/><text x="81" y="181" fill="#555AC8" font-family="Arial,sans-serif" font-size="12" font-weight="700">Overview</text>
+  <g fill="#81899B" font-family="Arial,sans-serif" font-size="12"><text x="81" y="235">Blood glucose</text><text x="81" y="280">Insulin calculator</text><text x="81" y="325">Meal planner</text><text x="81" y="370">My care team</text></g>
+  <g stroke="#8D95A7" stroke-width="1.6"><path d="M55 220h15v15H55z"/><path d="M55 265h15v15H55zM59 268v9m7-9v9"/><circle cx="62" cy="310" r="8"/><path d="M56 310h12m-6-6v12"/><circle cx="62" cy="355" r="8"/><path d="M58 355h8m-4-4v8"/></g>
+  <rect x="41" y="603" width="182" height="63" rx="12" fill="#FFFFFF" stroke="#E6E8F0"/><circle cx="68" cy="634" r="17" fill="#FFE3DD"/><text x="62" y="638" fill="#C86D66" font-family="Arial,sans-serif" font-size="11" font-weight="700">AN</text><text x="94" y="630" fill="#4B5264" font-family="Arial,sans-serif" font-size="11" font-weight="700">Adam Naser</text><text x="94" y="647" fill="#969DAE" font-family="Arial,sans-serif" font-size="9">Patient account</text>
+  <text x="275" y="71" fill="#343B4E" font-family="Arial,sans-serif" font-size="25" font-weight="700">Good morning, Adam</text><text x="275" y="96" fill="#9299A8" font-family="Arial,sans-serif" font-size="12">Your health at a glance · Tuesday, June 18</text>
+  <rect x="1011" y="50" width="126" height="38" rx="10" fill="#F6F7FB" stroke="#E7E8EF"/><circle cx="1033" cy="69" r="5" fill="#72C49A"/><text x="1045" y="73" fill="#737B8D" font-family="Arial,sans-serif" font-size="11">All in range</text>
+  <rect x="275" y="127" width="533" height="233" rx="16" fill="#FFFFFF" stroke="#E7E9F1"/>
+  <text x="300" y="161" fill="#464D60" font-family="Arial,sans-serif" font-size="14" font-weight="700">Blood glucose</text><text x="300" y="182" fill="#9BA2B0" font-family="Arial,sans-serif" font-size="10">Today · mmol/L</text>
+  <text x="300" y="252" fill="#363D51" font-family="Arial,sans-serif" font-size="48" font-weight="700">7.1</text><text x="390" y="250" fill="#8D96A6" font-family="Arial,sans-serif" font-size="14">mmol/L</text>
+  <rect x="300" y="270" width="113" height="25" rx="12" fill="#E8F7EF"/><circle cx="315" cy="282" r="4" fill="#59B985"/><text x="326" y="286" fill="#4B9D73" font-family="Arial,sans-serif" font-size="10" font-weight="700">In target range</text>
+  <g stroke="#EDF0F5"><path d="M455 207h322M455 241h322M455 275h322M455 309h322"/></g>
+  <path d="M458 290c26-20 41-30 60-22s34-24 57-18 37 31 60 17 38-23 59-15 32 28 54 7 20-18 29-20" stroke="#7A83EB" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M458 290c26-20 41-30 60-22s34-24 57-18 37 31 60 17 38-23 59-15 32 28 54 7 20-18 29-20v92H458z" fill="#7A83EB" opacity=".08"/>
+  <g fill="#9AA1AF" font-family="Arial,sans-serif" font-size="9"><text x="455" y="336">6 AM</text><text x="550" y="336">9 AM</text><text x="646" y="336">12 PM</text><text x="742" y="336">3 PM</text></g>
+  <rect x="829" y="127" width="308" height="233" rx="16" fill="#FFFFFF" stroke="#E7E9F1"/>
+  <text x="854" y="161" fill="#464D60" font-family="Arial,sans-serif" font-size="14" font-weight="700">Next reminder</text>
+  <rect x="854" y="183" width="258" height="83" rx="12" fill="#F5F4FF"/>
+  <circle cx="883" cy="224" r="19" fill="#E6E4FF"/><path d="M883 212v13l9 5" stroke="#777DE0" stroke-width="2" stroke-linecap="round"/>
+  <text x="914" y="216" fill="#6369D0" font-family="Arial,sans-serif" font-size="10" font-weight="700">12:30 PM</text><text x="914" y="236" fill="#4E5569" font-family="Arial,sans-serif" font-size="12" font-weight="700">After-lunch check</text><text x="854" y="296" fill="#9299A8" font-family="Arial,sans-serif" font-size="10">Stay on top of your daily readings.</text>
+  <rect x="854" y="315" width="258" height="27" rx="8" fill="url(#blue)"/><text x="947" y="333" fill="#FFF" font-family="Arial,sans-serif" font-size="10" font-weight="700">View reminders</text>
+  <text x="275" y="403" fill="#454C5E" font-family="Arial,sans-serif" font-size="16" font-weight="700">Your care plan</text><text x="1067" y="402" fill="#747CE1" font-family="Arial,sans-serif" font-size="10" font-weight="700">See all →</text>
+  <rect x="275" y="423" width="267" height="221" rx="15" fill="#FFFFFF" stroke="#E7E9F1"/><rect x="294" y="442" width="43" height="43" rx="13" fill="#FFF0E8"/><path d="M307 463h17m-8-9v18" stroke="#E39B6C" stroke-width="2" stroke-linecap="round"/><text x="294" y="517" fill="#4A5162" font-family="Arial,sans-serif" font-size="13" font-weight="700">Insulin calculator</text><text x="294" y="539" fill="#969DAD" font-family="Arial,sans-serif" font-size="10">Estimate your mealtime dose</text><rect x="294" y="566" width="228" height="43" rx="10" fill="#FFF8F3"/><text x="309" y="584" fill="#9D8C7F" font-family="Arial,sans-serif" font-size="9">CARBS IN MEAL</text><text x="309" y="600" fill="#6C625B" font-family="Arial,sans-serif" font-size="12" font-weight="700">45 g</text><text x="493" y="592" fill="#D89468" font-family="Arial,sans-serif" font-size="10" font-weight="700">Calculate →</text>
+  <rect x="559" y="423" width="267" height="221" rx="15" fill="#FFFFFF" stroke="#E7E9F1"/><rect x="578" y="442" width="43" height="43" rx="13" fill="#EDF7EE"/><path d="M590 465q10-16 20 0m-16-5q7-11 14 0m-8 8h2" stroke="#79B785" stroke-width="2" stroke-linecap="round"/><text x="578" y="517" fill="#4A5162" font-family="Arial,sans-serif" font-size="13" font-weight="700">Balanced meals</text><text x="578" y="539" fill="#969DAD" font-family="Arial,sans-serif" font-size="10">Ideas made for your care routine</text><rect x="578" y="565" width="228" height="54" rx="10" fill="#F5F8F3"/><circle cx="603" cy="592" r="15" fill="#E6EEDD"/><path d="M594 592q9-14 18 0-9 13-18 0" fill="#81A870"/><text x="627" y="589" fill="#66745E" font-family="Arial,sans-serif" font-size="10" font-weight="700">Green lentil bowl</text><text x="627" y="605" fill="#9AA18F" font-family="Arial,sans-serif" font-size="9">Balanced · 25 min</text>
+  <rect x="843" y="423" width="294" height="221" rx="15" fill="#FFFFFF" stroke="#E7E9F1"/>
+  <text x="868" y="457" fill="#4A5162" font-family="Arial,sans-serif" font-size="13" font-weight="700">This week</text><text x="868" y="477" fill="#969DAD" font-family="Arial,sans-serif" font-size="10">Reading consistency</text>
+  <g fill="#D8D9FA"><rect x="872" y="528" width="19" height="48" rx="6"/><rect x="908" y="510" width="19" height="66" rx="6"/><rect x="944" y="519" width="19" height="57" rx="6"/><rect x="980" y="493" width="19" height="83" rx="6"/><rect x="1016" y="504" width="19" height="72" rx="6"/><rect x="1052" y="486" width="19" height="90" rx="6"/><rect x="1088" y="500" width="19" height="76" rx="6"/></g>
+  <g fill="#9AA1AF" font-family="Arial,sans-serif" font-size="8"><text x="875" y="594">M</text><text x="911" y="594">T</text><text x="947" y="594">W</text><text x="983" y="594">T</text><text x="1019" y="594">F</text><text x="1055" y="594">S</text><text x="1091" y="594">S</text></g>
+  <text x="868" y="622" fill="#777DE0" font-family="Arial,sans-serif" font-size="10" font-weight="700">12 of 14 readings logged</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F1E9"/><stop offset="1" stop-color="#E9E1D4"/></linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D7914D"/><stop offset="1" stop-color="#8E4F2C"/></linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="672" rx="20" fill="#FBFAF7" stroke="#E4DDD2"/>
+  <rect x="24" y="24" width="190" height="672" rx="20" fill="#282521"/>
+  <path d="M194 24h20v672h-20z" fill="#282521"/>
+  <circle cx="64" cy="69" r="20" fill="url(#coffee)"/><path d="M53 72h22M57 65h14M60 58c-4-6-4-8-4-8m12 8c4-6 4-8 4-8" stroke="#FFF6E9" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="94" y="75" fill="#FFF8EC" font-family="Arial,sans-serif" font-size="20" font-weight="700">Qahwati</text>
+  <text x="46" y="131" fill="#9A9287" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">MAIN MENU</text>
+  <rect x="38" y="149" width="160" height="46" rx="11" fill="#45362A"/>
+  <circle cx="62" cy="172" r="9" stroke="#EAB477" stroke-width="2"/><path d="M62 167v6l4 2" stroke="#EAB477" stroke-width="2" stroke-linecap="round"/>
+  <text x="82" y="177" fill="#F8E8D4" font-family="Arial,sans-serif" font-size="13" font-weight="600">Point of sale</text>
+  <g fill="#AFA69A" font-family="Arial,sans-serif" font-size="13"><text x="82" y="234">Dashboard</text><text x="82" y="282">Inventory</text><text x="82" y="330">Credit book</text><text x="82" y="378">Reports</text></g>
+  <g stroke="#AFA69A" stroke-width="1.7" opacity=".85"><rect x="52" y="219" width="17" height="13" rx="2"/><path d="M52 267h17v14H52zM53 315h15v14H53zM52 363h17v14H52z"/></g>
+  <rect x="42" y="618" width="154" height="48" rx="12" fill="#37332E"/>
+  <circle cx="64" cy="642" r="13" fill="#BD7C43"/><text x="59" y="646" fill="white" font-family="Arial,sans-serif" font-size="10" font-weight="700">M</text><text x="84" y="638" fill="#F6EEE3" font-family="Arial,sans-serif" font-size="11" font-weight="700">Café Medina</text><text x="84" y="653" fill="#BFB3A4" font-family="Arial,sans-serif" font-size="9">Main branch</text>
+  <text x="245" y="70" fill="#2C2925" font-family="Arial,sans-serif" font-size="26" font-weight="700">Point of sale</text>
+  <text x="245" y="95" fill="#8A8177" font-family="Arial,sans-serif" font-size="12">Tuesday, 18 June 2025 · Morning shift</text>
+  <rect x="245" y="119" width="618" height="44" rx="11" fill="#F3F0EA" stroke="#E9E3D9"/>
+  <circle cx="270" cy="141" r="7" stroke="#93897B" stroke-width="1.6"/><path d="m275 146 5 5" stroke="#93897B" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="291" y="145" fill="#AAA196" font-family="Arial,sans-serif" font-size="12">Search menu items...</text>
+  <rect x="880" y="119" width="263" height="44" rx="11" fill="#FFF" stroke="#E9E3D9"/><circle cx="905" cy="141" r="8" fill="#64A77C"/><text x="923" y="145" fill="#615A51" font-family="Arial,sans-serif" font-size="12">Shift open · Cashier 01</text>
+  <g font-family="Arial,sans-serif" font-size="11" font-weight="600">
+    <rect x="245" y="179" width="77" height="31" rx="15" fill="#9A5B35"/><text x="265" y="199" fill="#FFF8EF">All items</text>
+    <rect x="331" y="179" width="88" height="31" rx="15" fill="#F2EEE7"/><text x="351" y="199" fill="#756B60">Coffee</text>
+    <rect x="428" y="179" width="90" height="31" rx="15" fill="#F2EEE7"/><text x="446" y="199" fill="#756B60">Tea &amp; more</text>
+    <rect x="527" y="179" width="91" height="31" rx="15" fill="#F2EEE7"/><text x="547" y="199" fill="#756B60">Breakfast</text>
+  </g>
+  <g>
+    <rect x="245" y="228" width="190" height="185" rx="14" fill="#FFF" stroke="#EAE4DA"/><rect x="258" y="241" width="164" height="99" rx="10" fill="#E9C9A6"/><circle cx="340" cy="289" r="38" fill="#FAF2E7"/><circle cx="340" cy="289" r="27" fill="#9B5B39"/><ellipse cx="340" cy="289" rx="20" ry="15" fill="#E4BD8E"/><path d="M330 285c7-8 13 9 20 0s9 2 2 10-12-5-21 2" stroke="#FFF2DC" stroke-width="3" stroke-linecap="round"/><text x="260" y="366" fill="#322D28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Cappuccino</text><text x="260" y="391" fill="#9B5B35" font-family="Arial,sans-serif" font-size="12" font-weight="700">6.500 TND</text><circle cx="407" cy="384" r="14" fill="#F2EEE7"/><path d="M402 384h10m-5-5v10" stroke="#80634A" stroke-width="1.5"/>
+    <rect x="450" y="228" width="190" height="185" rx="14" fill="#FFF" stroke="#EAE4DA"/><rect x="463" y="241" width="164" height="99" rx="10" fill="#E9DABF"/><rect x="500" y="255" width="89" height="65" rx="18" fill="#F9F4E9"/><path d="M510 274c19-20 48-15 68 0-3 23-19 35-36 35s-29-12-32-35z" fill="#A96A42"/><circle cx="530" cy="280" r="4" fill="#F1D4AE"/><circle cx="549" cy="291" r="4" fill="#F1D4AE"/><circle cx="566" cy="278" r="4" fill="#F1D4AE"/><text x="465" y="366" fill="#322D28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Almond croissant</text><text x="465" y="391" fill="#9B5B35" font-family="Arial,sans-serif" font-size="12" font-weight="700">4.000 TND</text><circle cx="612" cy="384" r="14" fill="#F2EEE7"/><path d="M607 384h10m-5-5v10" stroke="#80634A" stroke-width="1.5"/>
+    <rect x="655" y="228" width="190" height="185" rx="14" fill="#FFF" stroke="#EAE4DA"/><rect x="668" y="241" width="164" height="99" rx="10" fill="#E8C6AE"/><rect x="709" y="255" width="80" height="69" rx="22" fill="#F9F1E8"/><path d="M723 270h53l-5 41h-43z" fill="#7B4934"/><path d="M718 270h63" stroke="#F3D0A7" stroke-width="5" stroke-linecap="round"/><path d="M776 278h11c13 0 12 18-3 18h-6" stroke="#7B4934" stroke-width="5"/><text x="670" y="366" fill="#322D28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Mint tea</text><text x="670" y="391" fill="#9B5B35" font-family="Arial,sans-serif" font-size="12" font-weight="700">3.500 TND</text><circle cx="817" cy="384" r="14" fill="#F2EEE7"/><path d="M812 384h10m-5-5v10" stroke="#80634A" stroke-width="1.5"/>
+    <rect x="245" y="428" width="190" height="185" rx="14" fill="#FFF" stroke="#EAE4DA"/><rect x="258" y="441" width="164" height="99" rx="10" fill="#D9D5C5"/><circle cx="340" cy="490" r="34" fill="#F5F0E4"/><path d="M321 477q19-16 38 0l-4 26q-15 12-30 0z" fill="#C78549"/><path d="M323 481q17-10 33 0" stroke="#8F4F32" stroke-width="5"/><text x="260" y="566" fill="#322D28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Fresh orange juice</text><text x="260" y="591" fill="#9B5B35" font-family="Arial,sans-serif" font-size="12" font-weight="700">7.000 TND</text>
+    <rect x="450" y="428" width="190" height="185" rx="14" fill="#FFF" stroke="#EAE4DA"/><rect x="463" y="441" width="164" height="99" rx="10" fill="#E8D4B4"/><circle cx="545" cy="490" r="34" fill="#F6EBD8"/><path d="M517 491q28-34 56 0-28 33-56 0" fill="#AD714A"/><circle cx="545" cy="490" r="10" fill="#F4D895"/><text x="465" y="566" fill="#322D28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Tunisian omelette</text><text x="465" y="591" fill="#9B5B35" font-family="Arial,sans-serif" font-size="12" font-weight="700">9.500 TND</text>
+    <rect x="655" y="428" width="190" height="185" rx="14" fill="#FFF" stroke="#EAE4DA"/><rect x="668" y="441" width="164" height="99" rx="10" fill="#E4D7C8"/><rect x="710" y="454" width="81" height="74" rx="8" fill="#F4E9D8"/><path d="M719 465h63v10h-63z" fill="#814B35"/><path d="M719 480h63v10h-63z" fill="#E1B87E"/><path d="M719 495h63v10h-63z" fill="#7A9B6B"/><text x="670" y="566" fill="#322D28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Club sandwich</text><text x="670" y="591" fill="#9B5B35" font-family="Arial,sans-serif" font-size="12" font-weight="700">12.000 TND</text>
+  </g>
+  <rect x="880" y="179" width="263" height="471" rx="16" fill="#F6F3ED" stroke="#E9E2D8"/>
+  <text x="903" y="214" fill="#302B26" font-family="Arial,sans-serif" font-size="16" font-weight="700">Current order</text>
+  <rect x="1079" y="194" width="42" height="25" rx="12" fill="#EAE4DA"/><text x="1092" y="211" fill="#71665B" font-family="Arial,sans-serif" font-size="10">#08</text>
+  <path d="M903 238h217" stroke="#E2DBD0"/>
+  <g font-family="Arial,sans-serif"><text x="903" y="267" fill="#38322D" font-size="12" font-weight="700">Cappuccino</text><text x="903" y="284" fill="#93877A" font-size="10">1 × 6.500 TND</text><text x="1070" y="275" fill="#4B4137" font-size="11" font-weight="700">6.500</text><text x="903" y="319" fill="#38322D" font-size="12" font-weight="700">Almond croissant</text><text x="903" y="336" fill="#93877A" font-size="10">1 × 4.000 TND</text><text x="1070" y="327" fill="#4B4137" font-size="11" font-weight="700">4.000</text><text x="903" y="371" fill="#38322D" font-size="12" font-weight="700">Mint tea</text><text x="903" y="388" fill="#93877A" font-size="10">1 × 3.500 TND</text><text x="1070" y="379" fill="#4B4137" font-size="11" font-weight="700">3.500</text></g>
+  <path d="M903 408h217" stroke="#E2DBD0"/>
+  <g font-family="Arial,sans-serif" font-size="11"><text x="903" y="438" fill="#82786D">Subtotal</text><text x="1072" y="438" fill="#4B4137">14.000 TND</text><text x="903" y="465" fill="#82786D">Tax (7%)</text><text x="1072" y="465" fill="#4B4137">0.980 TND</text></g>
+  <path d="M903 484h217" stroke="#E2DBD0" stroke-dasharray="4 5"/>
+  <text x="903" y="517" fill="#352F29" font-family="Arial,sans-serif" font-size="14" font-weight="700">Total due</text><text x="1039" y="517" fill="#9B5B35" font-family="Arial,sans-serif" font-size="14" font-weight="700">14.980</text>
+  <rect x="903" y="540" width="217" height="38" rx="9" fill="#EEE8DE"/><text x="922" y="564" fill="#70665B" font-family="Arial,sans-serif" font-size="11">Cash</text><text x="1088" y="564" fill="#70665B" font-family="Arial,sans-serif" font-size="11">Card</text>
+  <rect x="903" y="592" width="217" height="39" rx="10" fill="#9A5B35"/><text x="978" y="617" fill="#FFF8EF" font-family="Arial,sans-serif" font-size="12" font-weight="700">Complete sale</text>
+</svg>
